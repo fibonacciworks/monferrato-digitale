@@ -1,0 +1,6 @@
+anteprima.html
+*.zip
+.DS_Store
+__pycache__/
+ANALISI.md
+testi-originali.txt
